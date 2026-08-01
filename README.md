@@ -43,7 +43,7 @@ requests       → Pollinations image calls
 ## > run_locally
 
 ```bash
-$ git clone <your-repo-url>
+$ git clone https://github.com/Prateekxdev/life-os.git
 $ cd life-os
 $ pip install -r requirements.txt
 $ mkdir .streamlit
@@ -54,9 +54,9 @@ $ streamlit run app.py
 ## > deployment
 
 Deployed on **Streamlit Community Cloud**.
-Live URL: `<paste your deployed link here>`
+Live URL: https://life-os-nq4n2r96btdmhag9kgomu6.streamlit.app/
 
 ## > author
 
-Built by [Your Name] for the MirAI School of Technology
+Built by Prateek Sahu for the MirAI School of Technology
 Virtual Summer Internship 2026 — AI Builder Track.
